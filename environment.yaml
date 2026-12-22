@@ -1,0 +1,9 @@
+name: alura-dbt
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.9
+  - pip
+  - pip:
+    - dbt-core~=1.11
+    - dbt-postgres~=1.10

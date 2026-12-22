@@ -1,0 +1,77 @@
+[0m21:55:12.035653 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1071f6590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10738af90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10738b490>]}
+
+
+============================== 21:55:12.038981 | 79eecc69-3ee7-4549-a619-dabc941651c3 ==============================
+[0m21:55:12.038981 [info ] [MainThread]: Running with dbt=1.12.8
+[0m21:55:12.039367 [debug] [MainThread]: running dbt with arguments {'empty': 'None', 'indirect_selection': 'eager', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_format': 'default', 'version_check': 'True', 'write_json': 'True', 'invocation_command': 'dbt init dbt_curso', 'profiles_dir': '/Users/lynx/.dbt', 'log_path': 'logs', 'fail_fast': 'False', 'target_path': 'None', 'printer_width': '80', 'maximum_seed_size_mib': '1', 'use_experimental_parser': 'False', 'no_print': 'None', 'hints_enabled': 'True', 'debug': 'False', 'quiet': 'False', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'use_colors': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'log_cache_events': 'False'}
+[0m21:55:12.051196 [debug] [MainThread]: Starter project path: /Users/lynx/miniconda3/envs/alura-dbt/lib/python3.11/site-packages/dbt/include/starter_project
+[0m21:55:12.056023 [info ] [MainThread]: Setting up your profile.
+[0m21:58:19.024017 [info ] [MainThread]: Profile dbt_curso written to /Users/lynx/.dbt/profiles.yml using target's profile_template.yml and your supplied values.
+[0m21:58:19.033188 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m21:58:19.034644 [info ] [MainThread]: dbt version: 1.12.8
+[0m21:58:19.035057 [info ] [MainThread]: python version: 3.11.9
+[0m21:58:19.035336 [info ] [MainThread]: python path: /Users/lynx/miniconda3/envs/alura-dbt/bin/python
+[0m21:58:19.035659 [info ] [MainThread]: os info: macOS-26.5.1-arm64-arm-64bit
+[0m21:58:19.076469 [info ] [MainThread]: Using profiles dir at /Users/lynx/.dbt
+[0m21:58:19.076813 [info ] [MainThread]: Using profiles.yml file at /Users/lynx/.dbt/profiles.yml
+[0m21:58:19.077033 [info ] [MainThread]: Using dbt_project.yml file at /Users/lynx/dev/Engenharia de Dados/dbt/dbt_curso/dbt_project.yml
+[0m21:58:19.077685 [info ] [MainThread]: adapter type: postgres
+[0m21:58:19.078085 [info ] [MainThread]: adapter version: 1.11.0
+[0m21:58:19.139174 [info ] [MainThread]: Configuration:
+[0m21:58:19.139498 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m21:58:19.139671 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m21:58:19.139825 [info ] [MainThread]: Required dependencies:
+[0m21:58:19.140074 [debug] [MainThread]: Executing "git --help"
+[0m21:58:19.207814 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m21:58:19.208367 [debug] [MainThread]: STDERR: "b''"
+[0m21:58:19.208573 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m21:58:19.208752 [info ] [MainThread]: Connection:
+[0m21:58:19.208946 [info ] [MainThread]:   host: localhost
+[0m21:58:19.209089 [info ] [MainThread]:   port: 5432
+[0m21:58:19.209221 [info ] [MainThread]:   user: postgres
+[0m21:58:19.209352 [info ] [MainThread]:   database: dbt_curso
+[0m21:58:19.209502 [info ] [MainThread]:   schema: public
+[0m21:58:19.209631 [info ] [MainThread]:   connect_timeout: 10
+[0m21:58:19.209757 [info ] [MainThread]:   role: None
+[0m21:58:19.209889 [info ] [MainThread]:   search_path: None
+[0m21:58:19.210018 [info ] [MainThread]:   keepalives_idle: 0
+[0m21:58:19.210154 [info ] [MainThread]:   sslmode: None
+[0m21:58:19.210283 [info ] [MainThread]:   sslcert: None
+[0m21:58:19.210408 [info ] [MainThread]:   sslkey: None
+[0m21:58:19.210535 [info ] [MainThread]:   sslrootcert: None
+[0m21:58:19.210662 [info ] [MainThread]:   application_name: dbt
+[0m21:58:19.210789 [info ] [MainThread]:   autocommit: False
+[0m21:58:19.210915 [info ] [MainThread]:   retries: 1
+[0m21:58:19.211330 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m21:58:19.808603 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m21:58:19.885822 [debug] [MainThread]: Using postgres connection "debug"
+[0m21:58:19.886066 [debug] [MainThread]: On debug: select 1 as id
+[0m21:58:19.886222 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:58:20.201882 [debug] [MainThread]: SQL status: SELECT 1 in 0.315 seconds
+[0m21:58:20.202762 [debug] [MainThread]: On debug: Close
+[0m21:58:20.203019 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m21:58:20.203236 [info ] [MainThread]: [32mAll checks passed![0m
+[0m21:58:20.203501 [info ] [MainThread]: Your new dbt project "dbt_curso" was created!
+Initialized new project in /Users/lynx/dev/Engenharia de Dados/dbt/dbt_curso/dbt_curso
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m21:58:20.512625 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 188.5416, "process_in_blocks": "0", "process_kernel_time": 0.360913, "process_mem_max_rss": "130367488", "process_out_blocks": "0", "process_user_time": 0.96683}
+[0m21:58:20.514028 [debug] [MainThread]: Command `dbt init` succeeded at 21:58:20.513854 after 188.54 seconds
+[0m21:58:20.514605 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m21:58:20.515160 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107370a50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x111ad5cd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107372250>]}
+[0m21:58:20.515819 [debug] [MainThread]: Flushing usage events
+[0m21:58:21.749086 [debug] [MainThread]: An error was encountered while trying to flush usage events
